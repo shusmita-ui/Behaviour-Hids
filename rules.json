@@ -1,0 +1,7 @@
+{
+  "cpu_threshold": 80,
+  "suspicious_paths": ["/tmp", "/var/tmp"],
+  "trusted_users": ["root"]
+}
+
+
